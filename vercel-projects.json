@@ -1,0 +1,417 @@
+[
+  {
+    "name": "yashs-portfoliov2",
+    "id": "prj_myQjmqmkjeoa9qZ7x53aKwfYxyL3",
+    "description": "",
+    "framework": "nextjs",
+    "createdAt": 1764262370223,
+    "domains": [
+      {
+        "name": "v2.yashk.app",
+        "verified": true,
+        "redirect": null
+      },
+      {
+        "name": "yashs-portfoliov2.vercel.app",
+        "verified": true,
+        "redirect": null
+      }
+    ]
+  },
+  {
+    "name": "purplerain-new-dashboards",
+    "id": "prj_sEE4qe7ciAnSjOK887hySYqdSY5t",
+    "description": "",
+    "framework": "nextjs",
+    "createdAt": 1757425543430,
+    "domains": [
+      {
+        "name": "auth.purplerain.tech",
+        "verified": true,
+        "redirect": "dash.purplerain.tech"
+      },
+      {
+        "name": "dash.purplerain.tech",
+        "verified": true,
+        "redirect": null
+      },
+      {
+        "name": "purplerain-new-dashboards.vercel.app",
+        "verified": true,
+        "redirect": null
+      }
+    ]
+  },
+  {
+    "name": "purplerain-landing",
+    "id": "prj_vx1L2PCatnhZ0PaLAh2E1ooWX06c",
+    "description": "",
+    "framework": "nextjs",
+    "createdAt": 1750514843970,
+    "domains": [
+      {
+        "name": "preview-ui.purplerain.tech",
+        "verified": true,
+        "redirect": null
+      },
+      {
+        "name": "purplerain.tech",
+        "verified": true,
+        "redirect": "www.purplerain.tech"
+      },
+      {
+        "name": "www.purplerain.tech",
+        "verified": true,
+        "redirect": null
+      },
+      {
+        "name": "purplerain-landing.vercel.app",
+        "verified": true,
+        "redirect": null
+      }
+    ]
+  },
+  {
+    "name": "waymap-landing-pagev2",
+    "id": "prj_mAWhPsW1lvzIt0m8V1oNEdDwGSKq",
+    "description": "",
+    "framework": "vite",
+    "createdAt": 1741105692757,
+    "domains": [
+      {
+        "name": "waymap.yashk.app",
+        "verified": true,
+        "redirect": null
+      },
+      {
+        "name": "waymap-landing-pagev2.vercel.app",
+        "verified": true,
+        "redirect": null
+      }
+    ]
+  },
+  {
+    "name": "exif-photo-blog",
+    "id": "prj_irzINs65J8yHP27DvEq4RpVhXqku",
+    "description": "",
+    "framework": "nextjs",
+    "createdAt": 1749679147940,
+    "domains": [
+      {
+        "name": "photos.yashk.app",
+        "verified": true,
+        "redirect": null
+      },
+      {
+        "name": "exif-photo-blog-psi-sage.vercel.app",
+        "verified": true,
+        "redirect": null
+      }
+    ]
+  },
+  {
+    "name": "yashk-pastebin",
+    "id": "prj_fZEQgTu08BIyLDOdtBike2Zm9IOX",
+    "description": "",
+    "framework": "nextjs",
+    "createdAt": 1743260734143,
+    "domains": [
+      {
+        "name": "pastebin.yashk.app",
+        "verified": true,
+        "redirect": null
+      },
+      {
+        "name": "yashk-pastebin.vercel.app",
+        "verified": true,
+        "redirect": null
+      }
+    ]
+  },
+  {
+    "name": "auth-yashk-app",
+    "id": "prj_dmXFPdsjQJCl942m0BFMTH0hUHN8",
+    "description": "",
+    "framework": "nextjs",
+    "createdAt": 1739855014248,
+    "domains": [
+      {
+        "name": "auth.yashk.app",
+        "verified": true,
+        "redirect": null
+      },
+      {
+        "name": "auth-yashk-app.vercel.app",
+        "verified": true,
+        "redirect": null
+      }
+    ]
+  },
+  {
+    "name": "v0-joining-letter-generator",
+    "id": "prj_ZLzGZaw0vVRoTPejF8bOM9kC9Syv",
+    "description": "",
+    "framework": "nextjs",
+    "createdAt": 1750172977308,
+    "domains": [
+      {
+        "name": "gen-internal.purplerain.tech",
+        "verified": true,
+        "redirect": null
+      },
+      {
+        "name": "v0-joining-letter-generator.vercel.app",
+        "verified": true,
+        "redirect": null
+      }
+    ]
+  },
+  {
+    "name": "waymapscanner",
+    "id": "prj_YHC7IOy7HXhpxcRmZlvuuBCNBHW2",
+    "description": "",
+    "framework": "Not specified",
+    "createdAt": 1741103200851,
+    "domains": [
+      {
+        "name": "waymap-legacy.yashk.app",
+        "verified": true,
+        "redirect": null
+      },
+      {
+        "name": "waymapscanner.vercel.app",
+        "verified": true,
+        "redirect": null
+      }
+    ]
+  },
+  {
+    "name": "pastebin",
+    "id": "prj_W62toiKG5r0JCP4tFMEuliQ2RVZy",
+    "description": "",
+    "framework": "nextjs",
+    "createdAt": 1743260136112,
+    "domains": [
+      {
+        "name": "pastebin-puce.vercel.app",
+        "verified": true,
+        "redirect": null
+      }
+    ]
+  },
+  {
+    "name": "codequestt-hackathon",
+    "id": "prj_VLr9WvsOnpYX8775uWlh6rDnukya",
+    "description": "",
+    "framework": "Not specified",
+    "createdAt": 1729856225379,
+    "domains": [
+      {
+        "name": "codequestt.xyz",
+        "verified": true,
+        "redirect": "www.codequestt.xyz"
+      },
+      {
+        "name": "www.codequestt.xyz",
+        "verified": true,
+        "redirect": null
+      },
+      {
+        "name": "codequestt.yashk.app",
+        "verified": true,
+        "redirect": null
+      },
+      {
+        "name": "codequestt-hackathon.vercel.app",
+        "verified": true,
+        "redirect": null
+      }
+    ]
+  },
+  {
+    "name": "magic-portfolio",
+    "id": "prj_TOa3Iovn0DSlwCIGJaEXF5nNXVrB",
+    "description": "",
+    "framework": "nextjs",
+    "createdAt": 1749759409172,
+    "domains": [
+      {
+        "name": "magic-portfolio-five-mauve.vercel.app",
+        "verified": true,
+        "redirect": null
+      }
+    ]
+  },
+  {
+    "name": "mundane-existential-crisis-generator",
+    "id": "prj_SI7TWrtINKmBMTI8qYqFfaRq0AUs",
+    "description": "",
+    "framework": "Not specified",
+    "createdAt": 1732205799190,
+    "domains": [
+      {
+        "name": "mundane.yashk.app",
+        "verified": true,
+        "redirect": null
+      },
+      {
+        "name": "mundane-existential-crisis-generator.vercel.app",
+        "verified": true,
+        "redirect": null
+      }
+    ]
+  },
+  {
+    "name": "v0-purplerain-cyber-tools",
+    "id": "prj_ROye2CAwlYNDv3uQVI3dePr3Tb9z",
+    "description": "",
+    "framework": "nextjs",
+    "createdAt": 1750261940086,
+    "domains": [
+      {
+        "name": "tools.purplerain.tech",
+        "verified": true,
+        "redirect": null
+      },
+      {
+        "name": "v0-purplerain-cyber-tools.vercel.app",
+        "verified": true,
+        "redirect": null
+      }
+    ]
+  },
+  {
+    "name": "hackskye-website",
+    "id": "prj_PhI00n4mdI0KFhSRKYbFTNcqn3ng",
+    "description": "",
+    "framework": "vite",
+    "createdAt": 1741966860176,
+    "domains": [
+      {
+        "name": "hackskye.yashk.app",
+        "verified": true,
+        "redirect": null
+      },
+      {
+        "name": "hackskye-website.vercel.app",
+        "verified": true,
+        "redirect": null
+      }
+    ]
+  },
+  {
+    "name": "purplerain-teamdirectory",
+    "id": "prj_NRdupdonTkTmOnwtOmvMkFwgA3R3",
+    "description": "",
+    "framework": "nextjs",
+    "createdAt": 1751090377221,
+    "domains": [
+      {
+        "name": "team-directory.purplerain.tech",
+        "verified": true,
+        "redirect": null
+      },
+      {
+        "name": "purplerain-teamdirectory.vercel.app",
+        "verified": true,
+        "redirect": null
+      }
+    ]
+  },
+  {
+    "name": "ykanfusion-website",
+    "id": "prj_ILtdyTb0335omK1kPstF1BVckFdU",
+    "description": "",
+    "framework": "Not specified",
+    "createdAt": 1729860712157,
+    "domains": [
+      {
+        "name": "kanfusion.yashk.app",
+        "verified": true,
+        "redirect": null
+      },
+      {
+        "name": "ykanfusion-website.vercel.app",
+        "verified": true,
+        "redirect": null
+      }
+    ]
+  },
+  {
+    "name": "portfolio",
+    "id": "prj_G6MSLjPKZAAaKOcnwwIHsyoYsfJl",
+    "description": "",
+    "framework": "Not specified",
+    "createdAt": 1729859018997,
+    "domains": [
+      {
+        "name": "yash08.vercel.app",
+        "verified": true,
+        "redirect": null
+      },
+      {
+        "name": "cto.codequestt.xyz",
+        "verified": true,
+        "redirect": null
+      },
+      {
+        "name": "www.yashk.app",
+        "verified": true,
+        "redirect": null
+      },
+      {
+        "name": "yashk.app",
+        "verified": true,
+        "redirect": null
+      },
+      {
+        "name": "portfolio-pied-delta-34.vercel.app",
+        "verified": true,
+        "redirect": null
+      }
+    ]
+  },
+  {
+    "name": "fuckyou",
+    "id": "prj_DaViMBVpqRCZJ2BoIIQwYyuPGeVP",
+    "description": "",
+    "framework": "Not specified",
+    "createdAt": 1740157977467,
+    "domains": [
+      {
+        "name": "secret.yashk.app",
+        "verified": true,
+        "redirect": null
+      },
+      {
+        "name": "nigga.codequestt.xyz",
+        "verified": true,
+        "redirect": null
+      },
+      {
+        "name": "bitch.yashk.app",
+        "verified": true,
+        "redirect": "secret.yashk.app"
+      },
+      {
+        "name": "fuckyou-six.vercel.app",
+        "verified": true,
+        "redirect": null
+      }
+    ]
+  },
+  {
+    "name": "cyphersec-website-v2",
+    "id": "prj_Cw4KmEw9F967qn0h0dWBJ7F0Px1l",
+    "description": "",
+    "framework": "nextjs",
+    "createdAt": 1745220622822,
+    "domains": [
+      {
+        "name": "cyphersec-website-v2.vercel.app",
+        "verified": true,
+        "redirect": null
+      }
+    ]
+  }
+]
